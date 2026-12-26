@@ -1,26 +1,22 @@
-/* Footer.module.css */
-.rotateAnimation {
-    animation: rotate 0.5s infinite alternate;
+/* Rung nhẹ như chuông điện thoại rồi nghỉ, thay vì lắc liên tục. */
+.ring {
+    animation: ring 4s ease-in-out infinite;
 }
 
-@keyframes rotate {
-    0% {
-        transform: rotate(-30deg);
+@keyframes ring {
+    0%, 20%, 100% {
+        transform: rotate(0);
     }
-    100% {
-        transform: rotate(30deg);
+    4%, 12% {
+        transform: rotate(-18deg);
     }
-}
-
-@keyframes pulse {
-    0%, 100% {
-        transform: scale(1);
-    }
-    50% {
-        transform: scale(1.1);
+    8%, 16% {
+        transform: rotate(18deg);
     }
 }
 
-.pulse-animation {
-    animation: pulse 2s infinite;
+@media (prefers-reduced-motion: reduce) {
+    .ring {
+        animation: none;
+    }
 }
