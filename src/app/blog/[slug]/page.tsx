@@ -39,9 +39,9 @@ async function BlogDetail({ params }: Props) {
     if (!post) notFound();
 
     return (
-        <article className="p-4 max-w-4xl mx-auto">
-            <h1 className="text-4xl font-bold text-gray-800 mb-4">{post.title}</h1>
-            <p className="text-sm text-gray-500 mb-6">
+        <article className="mx-auto max-w-3xl px-5 py-12">
+            <h1 className="mb-4 text-4xl leading-tight font-extrabold tracking-tight text-balance lg:text-5xl">{post.title}</h1>
+            <p className="mb-8">
                 Đăng ngày: <time dateTime={post.date}>{post.date.split('-').reverse().join('/')}</time>
             </p>
 
@@ -51,17 +51,17 @@ async function BlogDetail({ params }: Props) {
                     alt={post.title}
                     width={800}
                     height={400}
-                    className="w-full h-96 object-cover rounded-lg"
+                    className="aspect-[2/1] w-full bg-sky object-cover"
                 />
             </div>
 
             <PostContent content={post.content} />
 
-            <div className="mt-8 flex flex-col items-center gap-3 text-center">
-                <Link href="/#services" className="font-semibold text-blue-600 hover:underline">
+            <div className="mt-8 flex flex-col items-start gap-5">
+                <Link href="/#services" className="inline-flex min-h-14 items-center rounded-md bg-lamp px-6 text-center text-lg font-extrabold hover:bg-[#ffd75e]">
                     Thuê xe 4, 7 chỗ có tài xế tại Tây Ninh
                 </Link>
-                <Link href="/blog" className="text-blue-500 hover:underline">
+                <Link href="/blog" className="font-bold text-sign underline underline-offset-4">
                     Quay lại danh sách bài viết
                 </Link>
             </div>

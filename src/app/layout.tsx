@@ -2,17 +2,12 @@ import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import { FACEBOOK_URL, SITE_NAME, SITE_URL } from "@/lib/site";
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Overpass } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+const overpass = Overpass({
+  variable: "--font-overpass",
+  subsets: ["latin", "vietnamese"],
 });
 
 const TITLE = "Thuê xe 4, 7 chỗ có tài xế tại Tây Ninh | Thanh Nhân";
@@ -64,7 +59,7 @@ const businessJsonLd = {
 
 const RootLayout = ({ children }: { children: React.ReactNode }) => {
   return (
-    <html lang="vi">
+    <html lang="vi" className={overpass.variable}>
       <head>
         <link rel="icon" href="/images/ic_logo.png" />
       </head>

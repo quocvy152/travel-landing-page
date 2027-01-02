@@ -3,26 +3,18 @@ import Link from 'next/link';
 
 const Blog = ({ heading: Heading = 'h2' }: { heading?: 'h1' | 'h2' }) => {
     return (
-        <section id="blogs" className="scroll-mt-20 p-8 bg-white">
-            <Heading className="text-3xl font-bold text-center mb-8 text-black">
-                Cập nhật <span className="text-blue-500">Tin tức Mới nhất</span>
-            </Heading>
-            <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6">
-                {blogPosts.map((post) => (
-                    <Link key={post.slug} href={`/blog/${post.slug}`} className="group">
-                        <div className="bg-white rounded-lg shadow-md overflow-hidden transition-transform duration-300 group-hover:scale-105">
-                            <img
-                                src={post.image}
-                                alt={post.title}
-                                className="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-110"
-                            />
-                            <div className="p-4">
-                                <p className="text-blue-500 text-sm font-semibold mb-2">{post.subtitle}</p>
-                                <h3 className="text-lg font-bold text-gray-800">{post.title}</h3>
-                            </div>
-                        </div>
-                    </Link>
-                ))}
+        <section id="blogs" className="scroll-mt-20 bg-concrete py-16 lg:py-24">
+            <div className="mx-auto max-w-7xl px-5 md:px-8">
+                <Heading className="text-4xl leading-tight font-extrabold tracking-tight lg:text-5xl">Đọc trước chuyến đi</Heading>
+                <div className="mt-8 grid gap-x-8 gap-y-10 md:grid-cols-3">
+                    {blogPosts.map((post) => (
+                        <Link key={post.slug} href={`/blog/${post.slug}`} className="group block">
+                            <img src={post.image} alt="" loading="lazy" className="aspect-[3/2] w-full bg-sky object-cover" />
+                            <h3 className="mt-4 text-xl leading-snug font-bold underline-offset-4 group-hover:underline">{post.title}</h3>
+                            <p className="mt-2 line-clamp-2">{post.description}</p>
+                        </Link>
+                    ))}
+                </div>
             </div>
         </section>
     );

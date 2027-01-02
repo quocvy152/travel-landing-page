@@ -4,58 +4,63 @@ import { PHONE_HREF, ZALO_URL } from '@/lib/site';
 const cars = [
     {
         title: 'Thuê xe 4 chỗ có tài xế',
-        description: 'Xe riêng cho 1–3 khách: đi công tác, khám bệnh, ra sân bay hoặc về trong ngày.',
+        guests: '1–3 khách',
+        description: 'Gọn, hợp khi đi công tác, khám bệnh, ra sân bay hoặc về trong ngày.',
         image: '/images/xe-4-cho.svg',
         alt: 'Hình minh họa xe 4 chỗ',
     },
     {
         title: 'Thuê xe 7 chỗ có tài xế',
-        description: 'Rộng rãi cho gia đình và nhóm 4–6 khách: du lịch, hành hương, về quê, đón tiễn sân bay.',
+        guests: '4–6 khách',
+        description: 'Rộng cho cả nhà và hành lý khi đi du lịch, hành hương, về quê.',
         image: '/images/xe-7-cho.svg',
         alt: 'Hình minh họa xe 7 chỗ',
     },
 ];
 
-const button = 'inline-flex min-h-12 items-center justify-center rounded-lg px-5 font-semibold transition-colors';
-
 const Services = () => {
     return (
-        <section id="services" className="scroll-mt-20 p-8">
-            <h2 className="text-3xl font-bold text-center text-balance text-black mb-3">Thuê xe 4 chỗ, 7 chỗ có tài xế</h2>
-            <p className="mx-auto mb-8 max-w-2xl text-center text-gray-700">
-                Xe hợp đồng du lịch theo chuyến hoặc theo ngày, đón tận nơi tại Tây Ninh.
-            </p>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-7xl mx-auto">
-                {cars.map((car) => (
-                    <div key={car.title} className="flex flex-col overflow-hidden rounded-lg bg-white shadow-md ring-1 ring-gray-200">
-                        <div className="relative">
-                            <img src={car.image} alt={car.alt} width={800} height={400} className="w-full aspect-[2/1] object-cover" />
-                            <span className="absolute bottom-2 left-2 rounded bg-black/60 px-2 py-1 text-xs text-white">Hình minh họa</span>
-                        </div>
-                        <div className="flex flex-1 flex-col p-6">
-                            <h3 className="text-2xl font-bold text-gray-900 mb-2">{car.title}</h3>
-                            <p className="mb-6 text-gray-700">{car.description}</p>
-                            <div className="mt-auto flex flex-wrap gap-3">
-                                <a href={PHONE_HREF} className={`${button} bg-blue-600 text-white hover:bg-blue-700`}>
-                                    Gọi 0903 383 234
-                                </a>
-                                <a
-                                    href={ZALO_URL}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className={`${button} text-blue-700 ring-1 ring-blue-600 hover:bg-blue-50`}
-                                >
-                                    Hỏi giá qua Zalo
-                                </a>
+        <section id="services" className="scroll-mt-20 py-16 lg:py-24">
+            <div className="mx-auto max-w-7xl px-5 md:px-8">
+                <h2 className="text-4xl leading-tight font-extrabold tracking-tight text-balance lg:text-5xl">Chọn xe theo số người đi</h2>
+                <p className="mt-3 max-w-xl text-lg">Xe hợp đồng du lịch theo chuyến hoặc theo ngày, đón tận nơi tại Tây Ninh.</p>
+
+                {/* Hai hình đặt sát nhau để mặt đường nối liền */}
+                <div className="mt-10 grid md:grid-cols-2">
+                    {cars.map((car) => (
+                        <div key={car.title} className="flex flex-col pb-10 md:pb-0 md:odd:pr-0">
+                            <div className="relative">
+                                <img src={car.image} alt={car.alt} width={800} height={400} className="aspect-[2/1] w-full object-cover" />
+                                <span className="absolute top-3 left-3 rounded-sm bg-white/90 px-2 py-0.5 text-sm">Hình minh họa</span>
+                            </div>
+                            <div className="pt-6 md:pr-10">
+                                <h3 className="text-2xl font-extrabold lg:text-3xl">{car.title}</h3>
+                                <p className="mt-2 max-w-md text-lg">
+                                    <strong>{car.guests}.</strong> {car.description}
+                                </p>
+                                <p className="mt-4 flex flex-wrap gap-x-6 gap-y-1 text-lg font-bold text-sign">
+                                    <a href={PHONE_HREF} className="inline-flex min-h-11 items-center underline decoration-2 underline-offset-4 hover:text-sign-deep">
+                                        Gọi đặt xe
+                                    </a>
+                                    <a
+                                        href={ZALO_URL}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="inline-flex min-h-11 items-center underline decoration-2 underline-offset-4 hover:text-sign-deep"
+                                    >
+                                        Hỏi giá qua Zalo
+                                    </a>
+                                </p>
                             </div>
                         </div>
-                    </div>
-                ))}
+                    ))}
+                </div>
+
+                <p className="border-t-2 border-concrete pt-6 text-lg md:mt-12">
+                    Cần xe lớn hơn, từ 9 đến 45 chỗ?{' '}
+                    <a href={PHONE_HREF} className="font-bold text-sign underline decoration-2 underline-offset-4 hover:text-sign-deep">Gọi để được tư vấn</a>
+                </p>
             </div>
-            <p className="mt-8 text-center text-gray-700">
-                Cần xe lớn hơn, từ 9 đến 45 chỗ?{' '}
-                <a href={PHONE_HREF} className="font-semibold text-blue-700 hover:underline">Gọi để được tư vấn</a>
-            </p>
         </section>
     );
 };

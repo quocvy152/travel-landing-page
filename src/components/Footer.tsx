@@ -27,14 +27,14 @@ const contactButton = `inline-flex min-h-12 items-center gap-3 rounded-lg px-5 f
 
 const Footer = () => {
     return (
-        <footer id="contact" className="scroll-mt-20 bg-[#12356b] px-6 text-white md:px-4">
-            <div className="mx-auto max-w-7xl pt-14 pb-28 md:pt-20 lg:pb-16">
+        <footer id="contact" className="scroll-mt-20 bg-ink text-white">
+            <div className="mx-auto max-w-7xl px-5 pt-14 md:px-8 pb-28 md:pt-20 lg:pb-16">
                 <div className="grid gap-12 lg:grid-cols-[7fr_5fr] lg:gap-16">
                     <div className="flex flex-col items-start justify-center">
-                        <h2 className="text-2xl font-semibold text-balance md:text-3xl">Gọi Thanh Nhân để đặt xe</h2>
+                        <h2 className="text-2xl font-bold text-balance md:text-3xl">Gọi Thanh Nhân để đặt xe</h2>
                         <a
                             href={PHONE_HREF}
-                            className={`mt-3 whitespace-nowrap text-[clamp(2.5rem,11.5vw,5.5rem)] leading-tight font-bold tabular-nums hover:text-blue-200 lg:text-[clamp(4rem,6.6vw,5.5rem)] ${focusRing}`}
+                            className={`mt-3 whitespace-nowrap text-[clamp(2.5rem,11.5vw,5.5rem)] leading-tight font-extrabold tabular-nums text-lamp hover:text-white lg:text-[clamp(4rem,6.6vw,5.5rem)] ${focusRing}`}
                         >
                             0903 383 234
                         </a>
@@ -103,7 +103,22 @@ const Footer = () => {
                 </div>
             </div>
 
-            <div className="fixed right-4 bottom-4 z-40 flex flex-col gap-3">
+            {/* Điện thoại: thanh gọi cố định ở cuối màn hình, không che nội dung */}
+            <div className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-2 pb-[env(safe-area-inset-bottom)] text-lg font-extrabold lg:hidden bg-lamp">
+                <a href={PHONE_HREF} className="flex min-h-14 items-center justify-center text-ink">
+                    Gọi đặt xe
+                </a>
+                <a
+                    href={ZALO_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex min-h-14 items-center justify-center bg-[#0068ff] text-white"
+                >
+                    Nhắn Zalo
+                </a>
+            </div>
+
+            <div className="fixed right-4 bottom-4 z-40 hidden flex-col gap-3 lg:flex">
                 <a
                     href={PHONE_HREF}
                     aria-label="Gọi 0903 383 234"

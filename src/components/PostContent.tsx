@@ -28,13 +28,13 @@ const PostContent = ({ content }: { content: string }) => {
         if (!line) continue;
         blocks.push(
             line.startsWith('### ')
-                ? <h2 key={blocks.length} className="mt-8 mb-3 text-2xl font-bold text-gray-800">{inline(line.slice(4))}</h2>
+                ? <h2 key={blocks.length} className="mt-8 mb-3 text-2xl font-extrabold">{inline(line.slice(4))}</h2>
                 : <p key={blocks.length} className="mb-4">{inline(line)}</p>
         );
     }
     flushList();
 
-    return <div className="text-lg leading-relaxed text-gray-700">{blocks}</div>;
+    return <div className="text-lg leading-relaxed">{blocks}</div>;
 };
 
 export default PostContent;
