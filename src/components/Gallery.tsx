@@ -1,6 +1,6 @@
 const Gallery = () => {
     return (
-        <section id="gallery" className="p-8">
+        <section id="gallery" className="scroll-mt-20 p-8">
             <h2 className="text-2xl font-bold text-black">Địa điểm du lịch</h2>
             <div className="grid grid-cols-3 gap-4">
                 {/* Add images here */}

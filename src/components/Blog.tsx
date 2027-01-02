@@ -6,8 +6,8 @@ const Blog = () => {
     const blogPosts = [
         {
             subtitle: "Du lịch Châu Đốc",
-            title: "Du lịch Châu Đốc: Bận Cần Biết Những Gì?",
-            image: "https://annhientravels.com.vn/upload/product/z489485762248241114de7d62a24ceb41f4647e81b07cd-6598.jpg",
+            title: "Du lịch Châu Đốc: Bạn Cần Biết Những Gì?",
+            image: "/images/chau-doc.svg",
             slug: "/blog/du-lich-chau-doc-ban-can-biet-nhung-gi",
         },
         {
@@ -17,15 +17,15 @@ const Blog = () => {
             slug: "/blog/11-diem-du-lich-khong-the-bo-qua-o-chau-doc",
         },
         {
-            subtitle: "Miền Ba Chùa Xứ",
-            title: "Miền Ba Chùa Xứ: Bạn Đã Thật Sự Hiểu ‘Hành Hương’",
+            subtitle: "Miếu Bà Chúa Xứ",
+            title: "Miếu Bà Chúa Xứ: Bạn Đã Thật Sự Hiểu ‘Hành Hương’",
             image: "https://datviettour.com.vn/uploads/images/mien-nam/an-giang/hinh-danh-thang/chua-phat-lon-800px.jpg",
             slug: "/blog/mien-ba-chua-xu-ban-da-that-su-hieu-hanh-huong",
         },
     ];
 
     return (
-        <section id="blogs" className="p-8 bg-white">
+        <section id="blogs" className="scroll-mt-20 p-8 bg-white">
             <h2 className="text-3xl font-bold text-center mb-8 text-black">
                 Cập nhật <span className="text-blue-500">Tin tức Mới nhất</span>
             </h2>
