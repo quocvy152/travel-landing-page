@@ -1,50 +1,20 @@
-"use client";
-
+import { blogPosts } from '@/lib/posts';
 import Link from 'next/link';
 
-const Blog = () => {
-    const blogPosts = [
-        {
-            subtitle: "Du lịch Châu Đốc",
-            title: "Du lịch Châu Đốc: Bạn Cần Biết Những Gì?",
-            image: "/images/chau-doc.svg",
-            slug: "/blog/du-lich-chau-doc-ban-can-biet-nhung-gi",
-        },
-        {
-            subtitle: "11 Điểm Du Lịch",
-            title: "11 Điểm Du Lịch Không Thể Bỏ Qua Ở Châu Đốc",
-            image: "https://www.thuexehoangvu.com/image/catalog/content/diem-du-lich-chau-doc/khu-du-lich-nui-cam-chau-doc.jpg",
-            slug: "/blog/11-diem-du-lich-khong-the-bo-qua-o-chau-doc",
-        },
-        {
-            subtitle: "Miếu Bà Chúa Xứ",
-            title: "Miếu Bà Chúa Xứ: Bạn Đã Thật Sự Hiểu ‘Hành Hương’",
-            image: "https://datviettour.com.vn/uploads/images/mien-nam/an-giang/hinh-danh-thang/chua-phat-lon-800px.jpg",
-            slug: "/blog/mien-ba-chua-xu-ban-da-that-su-hieu-hanh-huong",
-        },
-    ];
-
+const Blog = ({ heading: Heading = 'h2' }: { heading?: 'h1' | 'h2' }) => {
     return (
-        <section id="blogs" className="scroll-mt-20 p-8 bg-white">
-            <h2 className="text-3xl font-bold text-center mb-8 text-black">
-                Cập nhật <span className="text-blue-500">Tin tức Mới nhất</span>
-            </h2>
-            <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6">
-                {blogPosts.map((post, index) => (
-                    <Link key={index} href={post.slug} className="group">
-                        <div className="bg-white rounded-lg shadow-md overflow-hidden transition-transform duration-300 group-hover:scale-105">
-                            <img
-                                src={post.image}
-                                alt={post.title}
-                                className="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-110"
-                            />
-                            <div className="p-4">
-                                <h4 className="text-blue-500 text-sm font-semibold mb-2">{post.subtitle}</h4>
-                                <h3 className="text-lg font-bold text-gray-800">{post.title}</h3>
-                            </div>
-                        </div>
-                    </Link>
-                ))}
+        <section id="blogs" className="scroll-mt-20 bg-concrete py-16 lg:py-24">
+            <div className="mx-auto max-w-7xl px-5 md:px-8">
+                <Heading className="text-4xl leading-tight font-extrabold tracking-tight lg:text-5xl">Đọc trước chuyến đi</Heading>
+                <div className="mt-8 grid gap-x-8 gap-y-10 md:grid-cols-3">
+                    {blogPosts.map((post) => (
+                        <Link key={post.slug} href={`/blog/${post.slug}`} className="group block">
+                            <img src={post.image} alt="" loading="lazy" className="aspect-[3/2] w-full bg-sky object-cover" />
+                            <h3 className="mt-4 text-xl leading-snug font-bold underline-offset-4 group-hover:underline">{post.title}</h3>
+                            <p className="mt-2 line-clamp-2">{post.description}</p>
+                        </Link>
+                    ))}
+                </div>
             </div>
         </section>
     );
