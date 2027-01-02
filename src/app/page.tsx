@@ -17,7 +17,7 @@ const Home = () => {
             <AboutUs />
             <Gallery />
             {/* Mục đánh giá (components/Testimonials.tsx) tạm ẩn cho đến khi có đánh giá và ảnh của khách thật. */}
-            <Blog />
+            <Blog limit={3} />
         </div>
     );
 };
