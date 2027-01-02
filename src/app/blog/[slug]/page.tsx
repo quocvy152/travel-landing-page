@@ -8,8 +8,8 @@ type BlogDetailParams = {
 const blogPosts = [
     {
         subtitle: "Du lịch Châu Đốc",
-        title: "Du lịch Châu Đốc: Bận Cần Biết Những Gì?",
-        image: "https://annhientravels.com.vn/upload/product/z489485762248241114de7d62a24ceb41f4647e81b07cd-6598.jpg",
+        title: "Du lịch Châu Đốc: Bạn Cần Biết Những Gì?",
+        image: "/images/chau-doc.svg",
         slug: "du-lich-chau-doc-ban-can-biet-nhung-gi",
         date: "2025-03-22",
         content: `
@@ -31,7 +31,7 @@ const blogPosts = [
             - Chuẩn bị trang phục thoải mái, phù hợp với thời tiết và các hoạt động ngoài trời.
             - Tôn trọng văn hóa địa phương, đặc biệt khi tham quan các khu vực tâm linh.
 
-            Châu Đốc chắc chắn sẽ mang đến cho bạn một hành trình đáng nhớ với những trải nghiệm đốc đáo. Hãy lên kế hoạch ngay hôm nay!
+            Châu Đốc chắc chắn sẽ mang đến cho bạn một hành trình đáng nhớ với những trải nghiệm độc đáo. Hãy lên kế hoạch ngay hôm nay!
         `,
     },
     {
@@ -41,10 +41,10 @@ const blogPosts = [
         slug: "11-diem-du-lich-khong-the-bo-qua-o-chau-doc",
         date: "2025-03-22",
         content: `
-            Châu Đốc không chỉ nổi tiếng với thiên nhiên mà còn là nơi giao thoa văn hóa đốc đáo. Dưới đây là 11 điểm đến mà bạn không thể bỏ qua khi đến đây:
+            Châu Đốc không chỉ nổi tiếng với thiên nhiên mà còn là nơi giao thoa văn hóa độc đáo. Dưới đây là 11 điểm đến mà bạn không thể bỏ qua khi đến đây:
 
             ### 1. Chùa Bà Châu Đốc
-            Ngôi chùa linh thiêng với kiến trúc đốc đáo, thu hút hàng ngàn du khách mỗi năm để cầu may mắn và bình an.
+            Ngôi chùa linh thiêng với kiến trúc độc đáo, thu hút hàng ngàn du khách mỗi năm để cầu may mắn và bình an.
 
             ### 2. Rừng Tràm Trà Sư
             Một khu rừng ngập nước với hệ sinh thái đa dạng, nơi bạn có thể chèo thuyền ngắm cảnh và chụp ảnh.
@@ -62,7 +62,7 @@ const blogPosts = [
             Một cánh đồng lúa rộng lớn với khung cảnh yên bình, đặc biệt đẹp vào mùa lúa chín.
 
             ### 7. Làng Nổi Châu Đốc
-            Trải nghiệm cuộc sống trên sông đốc đáo của người dân địa phương.
+            Trải nghiệm cuộc sống trên sông độc đáo của người dân địa phương.
 
             ### 8. Miếu Bà Chúa Xứ
             Một địa điểm tâm linh quan trọng, thu hút đông đảo du khách đến cầu nguyện.
@@ -80,20 +80,20 @@ const blogPosts = [
         `,
     },
     {
-        subtitle: "Miền Ba Chùa Xứ",
-        title: "Miền Ba Chùa Xứ: Bạn Đã Thật Sự Hiểu ‘Hành Hương’",
+        subtitle: "Miếu Bà Chúa Xứ",
+        title: "Miếu Bà Chúa Xứ: Bạn Đã Thật Sự Hiểu ‘Hành Hương’",
         image: "https://datviettour.com.vn/uploads/images/mien-nam/an-giang/hinh-danh-thang/chua-phat-lon-800px.jpg",
         slug: "mien-ba-chua-xu-ban-da-that-su-hieu-hanh-huong",
         date: "2025-03-22",
         content: `
-            Hành hương đến miền Ba Chùa Xứ không chỉ là một chuyến đi tâm linh mà còn là hành trình khám phá văn hóa và lịch sử đặc sắc của vùng đất này. Dưới đây là những điều bạn cần biết:
+            Hành hương đến Miếu Bà Chúa Xứ không chỉ là một chuyến đi tâm linh mà còn là hành trình khám phá văn hóa và lịch sử đặc sắc của vùng đất này. Dưới đây là những điều bạn cần biết:
 
             ### 1. Ý nghĩa của hành hương
-            Hành hương là một truyền thống lâu đời của người dân miền Tây, đặc biệt tại khu vực Ba Chùa Xứ (Châu Đốc, Hà Tiên, Rạch Giá). Đây là dịp để cầu bình an, may mắn và bày tỏ lòng thành kính.
+            Hành hương là một truyền thống lâu đời của người dân miền Tây, đặc biệt tại Miếu Bà Chúa Xứ núi Sam (Châu Đốc). Đây là dịp để cầu bình an, may mắn và bày tỏ lòng thành kính.
 
             ### 2. Những ngôi chùa nổi tiếng
             - **Chùa Bà Châu Đốc**: Ngôi chùa linh thiêng nhất khu vực, thu hút hàng ngàn người đến cầu nguyện mỗi năm.
-            - **Chùa Vĩnh Nghiêm**: Một ngôi chùa với kiến trúc đốc đáo, nằm ở trung tâm Châu Đốc.
+            - **Chùa Vĩnh Nghiêm**: Một ngôi chùa với kiến trúc độc đáo, nằm ở trung tâm Châu Đốc.
             - **Chùa Hang (Hà Tiên)**: Ngôi chùa nằm trong hang động, mang vẻ đẹp huyền bí và yên bình.
 
             ### 3. Trải nghiệm hành hương
@@ -106,7 +106,7 @@ const blogPosts = [
             - Giữ gìn sự yên tĩnh và tôn nghiêm tại các khu vực tâm linh.
             - Chuẩn bị sức khỏe tốt vì một số ngôi chùa nằm ở vị trí cao hoặc khó di chuyển.
 
-            Hành hương đến miền Ba Chùa Xứ sẽ mang lại cho bạn những phút giây thanh tịnh và ý nghĩa. Hãy chuẩn bị tâm thế để trải nghiệm hành trình đặc biệt này!
+            Hành hương đến Miếu Bà Chúa Xứ sẽ mang lại cho bạn những phút giây thanh tịnh và ý nghĩa. Hãy chuẩn bị tâm thế để trải nghiệm hành trình đặc biệt này!
         `,
     },
 ];

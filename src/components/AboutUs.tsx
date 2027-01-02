@@ -2,7 +2,7 @@
 
 const AboutUs = () => {
     return (
-        <section id="about" className="p-8 bg-white">
+        <section id="about" className="scroll-mt-20 p-8 bg-white">
             <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-8">
                 {/* Phần nội dung văn bản */}
                 <div className="md:w-1/2">
@@ -48,11 +48,6 @@ const AboutUs = () => {
                         <img
                             src="https://trieuhaotravel.vn/Uploads/files/nthtrang/WT/TRONG%20NUOC/MIEN%20TRUNG/banner_mien_bac_30_4.jpg_small.webp"
                             alt="Bus 2"
-                            className="w-48 h-48 rounded-full border-4 border-blue-500 object-cover"
-                        />
-                        <img
-                            src="https://scontent.fsgn5-5.fna.fbcdn.net/v/t39.30808-6/483582507_1708178260056775_3761774238938713888_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=108&ccb=1-7&_nc_sid=833d8c&_nc_ohc=37dIZqyQKlMQ7kNvgEmeX9V&_nc_oc=Adm_uVmSkIHOaW5w2HsS1VV7HpS6eVH9u4V836WH2-ShTxH0siyJtbKH_2YnrQqld8E&_nc_zt=23&_nc_ht=scontent.fsgn5-5.fna&_nc_gid=CYMJm2TpcONPJAYSsJz5WQ&oh=00_AYFvC3WjvyifAg5OvKEstn5MVcmLOysfIeomB4iHDBBNFg&oe=67E3EE88"
-                            alt="Bus 3"
                             className="w-48 h-48 rounded-full border-4 border-blue-500 object-cover"
                         />
                     </div>

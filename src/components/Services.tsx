@@ -12,7 +12,7 @@ const Services = () => {
             title: "DỊCH VỤ THUÊ XE 7 CHỖ",
             description: "UY TÍN - GIÁ RẺ",
             contact: "Liên hệ: 0903.383.234",
-            image: "https://cdn.dailyxe.com.vn/image/tong-quan-toyota-innova-2018-1-36200j.jpg?1523938227174",
+            image: "/images/xe-7-cho.svg",
         },
         {
             title: "DỊCH VỤ THUÊ XE 9 CHỖ LIMOUSINE",
@@ -23,7 +23,7 @@ const Services = () => {
         {
             title: "DỊCH VỤ THUÊ XE 16 CHỖ",
             description: "UY TÍN - GIÁ RẺ",
-            contact: "Lien hệ: 0903.383.234",
+            contact: "Liên hệ: 0903.383.234",
             image: "https://xegaznga.com/wp-content/uploads/2023/06/xe-khach-16-cho-ford-transit-1.jpg",
         },
         {
@@ -41,7 +41,7 @@ const Services = () => {
     ];
 
     return (
-        <section id="services" className="p-8">
+        <section id="services" className="scroll-mt-20 p-8">
             <h2 className="text-3xl font-bold text-center text-black mb-8">LOẠI XE CHO THUÊ</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 max-w-7xl mx-auto">
                 {services.map((service, index) => (

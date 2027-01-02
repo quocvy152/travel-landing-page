@@ -13,7 +13,7 @@ const QualityAssurance = () => {
                 </svg>
             ),
             title: "Xe Đời Mới, Hiện Đại",
-            description: "Đội 2019 – 2022. Kiểu dáng đẹp, không gian xe rộng rãi. Trang bị các tính năng an toàn tiên tiến nhất.",
+            description: "Đời 2019 – 2022. Kiểu dáng đẹp, không gian xe rộng rãi. Trang bị các tính năng an toàn tiên tiến nhất.",
         },
         {
             number: "02",
@@ -23,7 +23,7 @@ const QualityAssurance = () => {
                 </svg>
             ),
             title: "Tài Xế Cứng Tay Lái",
-            description: "Tác phong chuyên nghiệp. Luôn đúng giờ, đúng hành trình. Vui vẻ, thân thiện, có m hiều kinh nghiệm đảm nhiệm.",
+            description: "Tác phong chuyên nghiệp. Luôn đúng giờ, đúng hành trình. Vui vẻ, thân thiện, có nhiều kinh nghiệm.",
         },
         {
             number: "03",
@@ -33,7 +33,7 @@ const QualityAssurance = () => {
                 </svg>
             ),
             title: "Đưa Đón Tận Nơi",
-            description: "Hoàng Vũ thực hiện đưa đón / trả khách linh hoạt theo lộ trình thực tế hoặc theo yêu cầu của khách hàng.",
+            description: "Thanh Nhân thực hiện đưa đón / trả khách linh hoạt theo lộ trình thực tế hoặc theo yêu cầu của khách hàng.",
         },
         {
             number: "04",
