@@ -11,6 +11,64 @@ export type Post = {
 
 export const blogPosts: Post[] = [
     {
+        subtitle: "Đi khám bệnh",
+        title: "Thuê xe đi bệnh viện TP.HCM từ Tây Ninh: giờ đi và lưu ý",
+        image: "/images/di-benh-vien.svg",
+        slug: "thue-xe-di-benh-vien-tphcm-tu-tay-ninh",
+        description: "Kinh nghiệm thuê xe đi bệnh viện TP.HCM từ Tây Ninh: nên xuất phát mấy giờ, giấy tờ cần mang, chọn xe 4 hay 7 chỗ và khi nào phải gọi 115.",
+        date: "2027-01-03",
+        content: `
+            Từ Tây Ninh lên các bệnh viện lớn ở TP.HCM khoảng 100 km, thường mất 2 đến 3 giờ. Muốn có mặt lúc 7:00, bạn nên đi từ khoảng 4:00. Thuê xe riêng có tài xế giúp người bệnh được đón tận nhà, ngồi nghỉ trên đường và có xe chờ đưa về sau khi khám.
+
+            ### Lưu ý quan trọng: cấp cứu hãy gọi 115
+            Xe 4 chỗ và 7 chỗ chỉ phù hợp với người bệnh ổn định, tự ngồi được, đi khám theo lịch hoặc xuất viện về nhà. Nếu người bệnh khó thở, đau ngực, yếu liệt, lơ mơ, chảy máu nhiều hoặc phải nằm trong lúc di chuyển, hãy gọi 115 hoặc đến cơ sở y tế gần nhất. Khi bác sĩ yêu cầu chuyển viện, hãy hỏi bệnh viện về xe cứu thương.
+
+            ### Nên xuất phát lúc mấy giờ?
+            - **Thời gian chạy xe:** tính 2 giờ rưỡi đến 3 giờ vì sáng sớm trong tuần cửa ngõ thành phố hay đông.
+            - **Muốn đến lúc 7:00:** đi khoảng 4:00.
+            - **Có hẹn lúc 9:00:** đi khoảng 5:30, để dư thời gian tìm phòng khám và làm thủ tục.
+            Nếu có lịch hẹn theo giờ, bạn không cần đến quá sớm. Hãy đặt lịch trước qua ứng dụng hoặc tổng đài của bệnh viện để đỡ phải xếp hàng.
+
+            ### Địa chỉ một số bệnh viện lớn ở TP.HCM
+            - **Bệnh viện Chợ Rẫy:** 201B Nguyễn Chí Thanh, phường Chợ Lớn.
+            - **Bệnh viện Đại học Y Dược, cơ sở 1:** 215 Hồng Bàng, phường Chợ Lớn.
+            - **Bệnh viện Ung Bướu, cơ sở 1:** 3 Nơ Trang Long, khu vực Bình Thạnh.
+            - **Bệnh viện Ung Bướu, cơ sở 2:** đường D400, khu vực Thủ Đức.
+            Nhiều bệnh viện có hơn một cơ sở và cách nhau khá xa. Bạn hãy gửi cho tài xế đúng địa chỉ trên giấy hẹn. Giờ khám ngoài giờ và thứ Bảy mỗi nơi một khác, nên gọi bệnh viện hỏi lại trước ngày đi.
+
+            ### Giấy tờ cần mang theo
+            - Căn cước công dân hoặc ứng dụng VNeID.
+            - Thẻ bảo hiểm y tế, bản giấy hoặc trên ứng dụng VNeID, VssID.
+            - Giấy chuyển viện và giấy hẹn khám lại, nếu có.
+            - Hồ sơ bệnh, kết quả xét nghiệm, phim chụp và toa thuốc cũ.
+            - Thuốc đang dùng hằng ngày.
+
+            ### Bảo hiểm y tế khi khám ở TP.HCM
+            Mức chi trả tùy vào bệnh viện và việc bạn có giấy chuyển viện hay không. Từ ngày 1/7/2026, người tự đi khám ngoại trú ở bệnh viện cấp chuyên sâu vốn là tuyến tỉnh được trả 50% mức hưởng. Với bệnh viện từng thuộc tuyến trung ương như Chợ Rẫy, bạn nên xin giấy chuyển viện trước. Hãy hỏi nơi đăng ký khám ban đầu hoặc tổng đài bệnh viện để biết trường hợp của mình.
+
+            ### Nên chọn xe 4 chỗ hay 7 chỗ?
+            - **Xe 4 chỗ:** người bệnh đi cùng 1 đến 2 người nhà, ít đồ đạc.
+            - **Xe 7 chỗ:** cần ngả ghế cho thoải mái, mang xe lăn gấp hoặc nhiều đồ khi nhập viện.
+            Xem thêm [cách chọn xe theo số người và hành lý](/blog/nen-thue-xe-4-cho-hay-7-cho).
+
+            ### Báo gì cho nhà xe khi đặt?
+            - Giờ hẹn khám và địa chỉ đúng cơ sở.
+            - Người bệnh có đi lại khó, say xe hay cần dừng nghỉ nhiều lần không.
+            - Có mang xe lăn không, loại gấp được hay không.
+            - Dự kiến khám đến mấy giờ, cần xe chờ hay chỉ đi một chiều.
+            - Giá đã gồm phí cầu đường, phí đậu xe và phí chờ chưa.
+            Giờ khám xong khó đoán trước, nên bạn cần hỏi kỹ cách tính phí chờ. Bài [7 điều nên hỏi khi thuê xe hợp đồng](/blog/xe-hop-dong-du-lich-la-gi) có danh sách đầy đủ hơn.
+
+            ### Để người bệnh đỡ mệt trên đường
+            - Hỏi bác sĩ trước xem có cần nhịn ăn hay ngưng thuốc nào không.
+            - Mang áo khoác mỏng, gối cổ, nước và túi nôn.
+            - Dừng nghỉ giữa đường nếu người bệnh khó ngồi lâu.
+            - Lưu số của tài xế và hẹn sẵn điểm đón, vì cổng bệnh viện thường đông và khó đậu xe.
+
+            Nhà xe Thanh Nhân nhận đưa đón khám bệnh từ Tây Ninh lên TP.HCM bằng xe 4 và 7 chỗ có tài xế. Gọi 0903 383 234, cho biết giờ hẹn và tên bệnh viện để được báo giá.
+        `,
+    },
+    {
         subtitle: "Núi Bà Đen",
         title: "Thuê xe đi Núi Bà Đen có tài xế: kinh nghiệm đi về trong ngày",
         image: "/images/nui-ba-den.svg",
