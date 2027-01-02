@@ -82,11 +82,11 @@ const Banner = () => {
                 <div aria-hidden="true" className="relative h-20 border-t-8 border-concrete bg-asphalt lg:h-24">
                     <div className="absolute inset-x-0 bottom-5 h-1.5 bg-[repeating-linear-gradient(90deg,#fff_0_4rem,transparent_4rem_7rem)]" />
                     <img
-                        src="/images/xe-chay.svg"
+                        src="/images/xe-7-cho-cat-nen.webp"
                         alt=""
-                        width={496}
-                        height={244}
-                        className="arrive absolute right-5 bottom-4 w-44 lg:right-[6%] lg:bottom-6 lg:w-80"
+                        width={1008}
+                        height={415}
+                        className="arrive absolute right-5 bottom-2 w-52 lg:right-[5%] lg:bottom-3 lg:w-96"
                     />
                 </div>
             </div>

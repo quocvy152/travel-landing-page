@@ -1,6 +1,6 @@
 import { PHONE_HREF, ZALO_URL } from '@/lib/site';
 
-// Ảnh đang là hình minh họa. Khi có ảnh thật, chép vào public/images, đổi đường dẫn và xóa nhãn "Hình minh họa".
+// Xe 4 chỗ còn là hình minh họa. Khi có ảnh thật, chép vào public/images rồi đổi image, alt và label.
 const cars = [
     {
         title: 'Thuê xe 4 chỗ có tài xế',
@@ -8,13 +8,15 @@ const cars = [
         description: 'Gọn, hợp khi đi công tác, khám bệnh, ra sân bay hoặc về trong ngày.',
         image: '/images/xe-4-cho.svg',
         alt: 'Hình minh họa xe 4 chỗ',
+        label: 'Hình minh họa',
     },
     {
         title: 'Thuê xe 7 chỗ có tài xế',
         guests: '4–6 khách',
-        description: 'Rộng cho cả nhà và hành lý khi đi du lịch, hành hương, về quê.',
-        image: '/images/xe-7-cho.svg',
-        alt: 'Hình minh họa xe 7 chỗ',
+        description: 'Toyota Innova, rộng cho cả nhà và hành lý khi đi du lịch, hành hương, về quê.',
+        image: '/images/xe-7-cho-innova.webp',
+        alt: 'Xe 7 chỗ Toyota Innova màu bạc của nhà xe Thanh Nhân',
+        label: 'Xe thật, nền minh họa',
     },
 ];
 
@@ -31,7 +33,7 @@ const Services = () => {
                         <div key={car.title} className="flex flex-col pb-10 md:pb-0 md:odd:pr-0">
                             <div className="relative">
                                 <img src={car.image} alt={car.alt} width={800} height={400} className="aspect-[2/1] w-full object-cover" />
-                                <span className="absolute top-3 left-3 rounded-sm bg-white/90 px-2 py-0.5 text-sm">Hình minh họa</span>
+                                <span className="absolute top-3 left-3 rounded-sm bg-white/90 px-2 py-0.5 text-sm">{car.label}</span>
                             </div>
                             <div className="pt-6 md:pr-10">
                                 <h3 className="text-2xl font-extrabold lg:text-3xl">{car.title}</h3>
