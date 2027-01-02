@@ -1,9 +1,19 @@
+import Link from 'next/link';
 import type { ReactNode } from 'react';
 
 const inline = (text: string): ReactNode[] =>
-    text.split(/\*\*(.+?)\*\*/g).map((part, i) => (i % 2 ? <strong key={i}>{part}</strong> : part));
+    text.split(/(\*\*.+?\*\*|\[.+?\]\(.+?\))/g).map((part, i) => {
+        if (part.startsWith('**')) return <strong key={i}>{part.slice(2, -2)}</strong>;
+        const link = part.match(/^\[(.+?)\]\((.+?)\)$/);
+        if (!link) return part;
+        return (
+            <Link key={i} href={link[2]} className="font-bold text-sign underline underline-offset-4 hover:text-sign-deep">
+                {link[1]}
+            </Link>
+        );
+    });
 
-// Hiển thị phần cú pháp dùng trong src/lib/posts.ts: "### " là đề mục, "- " là danh sách, **chữ** là in đậm.
+// Hiển thị phần cú pháp dùng trong src/lib/posts.ts: "### " là đề mục, "- " là danh sách, **chữ** là in đậm, [chữ](/duong-dan) là liên kết.
 const PostContent = ({ content }: { content: string }) => {
     const blocks: ReactNode[] = [];
     let items: string[] = [];
