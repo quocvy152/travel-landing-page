@@ -42,21 +42,26 @@ const Banner = () => {
             <div className="relative z-10 flex items-center justify-center h-full">
                 <div className="px-8 py-6 rounded-lg">
                     <h1 className="text-white text-4xl md:text-5xl font-semibold italic tracking-wide" style={{ fontFamily: 'YourCustomFont, sans-serif', textShadow: '2px 2px 4px rgba(0, 0, 0, 0.5)' }}>
-                        Chào mừng bạn đến
+                        Thuê xe 4, 7 chỗ có tài xế
                         <span className="block mt-2 text-yellow-400">
-                            Dịch vụ du lịch Thanh Nhân
+                            tại Tây Ninh
                         </span>
                     </h1>
+                    <p className="mt-4 max-w-xl text-lg text-white md:text-xl" style={{ textShadow: '1px 1px 3px rgba(0, 0, 0, 0.7)' }}>
+                        Du lịch Thanh Nhân: đi sân bay, TP.HCM, Núi Bà Đen, du lịch gia đình. Đón tận nơi.
+                    </p>
                 </div>
             </div>
             <button 
-                onClick={goToPrevious} 
+                onClick={goToPrevious}
+                aria-label="Ảnh trước"
                 className="absolute left-0 top-1/2 transform -translate-y-1/2 bg-blue-500 bg-opacity-70 p-2 rounded-full cursor-pointer hover:bg-opacity-90 z-20"
             >
                 <ArrowBackIcon style={{ color: 'white' }} />
             </button>
             <button 
-                onClick={goToNext} 
+                onClick={goToNext}
+                aria-label="Ảnh sau"
                 className="absolute right-0 top-1/2 transform -translate-y-1/2 bg-blue-500 bg-opacity-70 p-2 rounded-full cursor-pointer hover:bg-opacity-90 z-20"
             >
                 <ArrowForwardIcon style={{ color: 'white' }} />

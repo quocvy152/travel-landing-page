@@ -6,7 +6,7 @@ const AboutUs = () => {
             <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-8">
                 {/* Phần nội dung văn bản */}
                 <div className="md:w-1/2">
-                    <h3 className="text-blue-600 text-4xl font-semibold mb-2">Về chúng tôi</h3>
+                    <p className="text-blue-600 text-4xl font-semibold mb-2">Về chúng tôi</p>
                     <h2 className="text-3xl font-bold text-black mb-4">Thuê xe hợp đồng du lịch Thanh Nhân</h2>
                     <p className="text-gray-700 mb-6">
                         Thanh Nhân luôn cam kết mang đến hành trình{" "}
@@ -42,12 +42,12 @@ const AboutUs = () => {
                     <div className="flex flex-wrap justify-center gap-4">
                         <img
                             src="https://vcdn1-vnexpress.vnecdn.net/2020/12/22/Toyota-01-mb-2072-1608609600.jpg?w=0&h=0&q=100&dpr=1&fit=crop&s=l6qwRKI5A4_M9I9KqBZuJg"
-                            alt="Bus 1"
+                            alt="Xe 7 chỗ trên đường du lịch"
                             className="w-48 h-48 rounded-full border-4 border-blue-500 object-cover"
                         />
                         <img
                             src="https://trieuhaotravel.vn/Uploads/files/nthtrang/WT/TRONG%20NUOC/MIEN%20TRUNG/banner_mien_bac_30_4.jpg_small.webp"
-                            alt="Bus 2"
+                            alt="Chùa trên núi lúc bình minh"
                             className="w-48 h-48 rounded-full border-4 border-blue-500 object-cover"
                         />
                     </div>

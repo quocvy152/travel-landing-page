@@ -13,13 +13,13 @@ const Header = () => {
                 <div>
                     <img
                         src="/images/ic_logo.png"
-                        alt="Logo"
+                        alt="Du lịch Thanh Nhân"
                         className="h-12 w-auto"
                     />
                 </div>
 
                 <div className="md:hidden">
-                    <button onClick={() => setIsOpen(!isOpen)} className="text-white">
+                    <button onClick={() => setIsOpen(!isOpen)} aria-label="Mở menu" aria-expanded={isOpen} className="text-white">
                         <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d={isOpen ? "M6 18L18 6M6 6l12 12" : "M4 6h16M4 12h16m-7 6h7"}></path>
                         </svg>

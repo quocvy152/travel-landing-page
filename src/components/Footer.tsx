@@ -1,9 +1,7 @@
+import { FACEBOOK_URL, PHONE_HREF, ZALO_URL } from '@/lib/site';
 import Link from 'next/link';
 import styles from './Footer.module.css';
 
-const PHONE_HREF = 'tel:0903383234';
-const ZALO_URL = 'https://zalo.me/0903383234';
-const FACEBOOK_URL = 'https://www.facebook.com/profile.php?id=100025938533548';
 
 const siteLinks = [
     { label: 'Giới thiệu', href: '/#about' },

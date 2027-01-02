@@ -5,6 +5,11 @@ import Gallery from '@/components/Gallery';
 import QualityAssurance from '@/components/QualityAssurance';
 import Services from '@/components/Services';
 import Testimonials from '@/components/Testimonials';
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+    alternates: { canonical: '/' },
+};
 
 const Home = () => {
     return (
